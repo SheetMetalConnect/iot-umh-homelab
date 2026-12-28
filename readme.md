@@ -124,10 +124,12 @@ IoT-UMH-Homelab/
 - **[UMH Management Console](https://management.umh.app/)** - Cloud-based monitoring and configuration
 - **[UMH Website](https://www.umh.app/)** - Product overview and enterprise offerings
 
-## Contact
-
-Questions? Open an issue or reach me at luke@vanenkhuizen.com
-
 ## License
 
 MIT License - see LICENSE file.
+
+## Disclaimer
+
+Shared as an open-source contribution under the [MIT licence](LICENSE), as is and without warranty of any kind. Things can change without notice. UMH, Tasmota, Grafana, InfluxDB and other product names are trademarks of their respective owners; naming them implies no affiliation or endorsement. Everything here is generic and contains no customer-specific information.
+
+For customer-specific requests, contact [Sheet Metal Connect](https://sheetmetalconnect.com/contact).
